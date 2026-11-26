@@ -1,98 +1,98 @@
 # Ryuki Sasaki
 
-## About Me
-Founder & CEO of SasaTech Inc. (Tokyo).  
+## 自己紹介
+株式会社SasaTech（東京）代表取締役CEO。
 
-Specialized in crypto and entertainment.  
+暗号資産とエンターテインメントの領域を専門にしています。
 
-Focused on creating value beyond what AI can automate.
+AIでは自動化できない価値を生み出すことに力を入れています。
 
-If I can help with anything, feel free to contact me!
+お役に立てることがあれば、お気軽にご連絡ください！
 
-## Skill Stack
+## スキル
 
-| Level | Skill |
+| レベル | スキル |
 |:----:|-------|
 | ★★★ | Node.js |
 | ★★★ | TypeScript |
 | ★★★ | React |
 | ★★★ | Next.js |
-| ★★  | Project Management |
+| ★★  | プロジェクトマネジメント |
 | ★   | Go |
 | ★   | Python |
 
-## Projects
+## 案件実績
 
-Selected work, newest first. Client names are withheld.
+主な案件を新しい順に掲載しています（クライアント名は非公開）。
 
-### Social Platform Launch — 2026–Present
-*Business planning, requirements, development & project management*
-- Turned the business concept into business/system requirements and a development roadmap
-- Mapped applicable laws and regulations to operations and system specs; worked with risk management and prepared materials for the FSA
-- Reported progress, issues and risks to the executive committee
-- **Tech:** Ruby on Rails, Next.js, React, TypeScript
+### ソーシャル事業の立ち上げ（2026–現在）
+*事業構想策定・要件定義・システム開発・プロジェクトマネジメント*
+- 事業構想を事業要件・システム要件および開発ロードマップへ具体化
+- 適用法令・規制要件を洗い出して業務・システム仕様へ反映し、リスク管理部門との調整や金融庁向け資料の作成を担当
+- 経営会議で進捗・課題・リスクを報告
+- **使用技術：** Ruby on Rails, Next.js, React, TypeScript
 
-### Derivatives Business: Financial Instruments Business Registration — 2025–2026
-*Regulatory & requirements consulting*
-- Organized the legal/regulatory requirements for registration under the Financial Instruments and Exchange Act
-- Defined front/middle/back-office, compliance and risk management requirements, and identified gaps and a roadmap toward the application
+### デリバティブ事業に係る金融商品取引業の登録支援（2025–2026）
+*法令・規制調査、要件定義*
+- 金融商品取引業の登録に必要な法令・規制要件を体系的に整理
+- フロント・ミドル・バックオフィス業務、コンプライアンス、リスク管理の要件を定義し、申請に向けた不足事項とロードマップを整理
 
-### Crypto Exchange: Token Listing & Delisting — 2025
-*Requirements definition, specifications, testing & PM*
-- Defined business and system requirements for new listings and delistings (trading halts, deposit/withdrawal suspension, customer notices, etc.)
-- Wrote system specifications across screens, APIs, batches and admin tools, integrating requirements from legal, compliance and risk management
-- Led test planning and execution through release decision, and reported to the executive committee
+### 暗号資産交換業者：暗号資産の新規上場・取扱廃止（2025）
+*要件定義・仕様書策定・テスト・プロジェクトマネジメント*
+- 新規上場・取扱廃止に伴う業務要件・システム要件を定義（注文停止、入出庫停止、顧客告知など）
+- 法務・コンプライアンス・リスク管理部門の要求を統合し、画面・API・バッチ・管理機能の仕様書を作成
+- テスト計画からリリース判定までを推進し、経営会議へ報告
 
-### Crypto Exchange: Travel Rule Compliance Review — 2024–2025
-*Regulatory research & gap analysis*
-- Researched Travel Rule laws, supervisory guidelines and self-regulatory rules, including overseas trends
-- Compared them against current operations and systems, identified compliance gaps, and supported the response plan
+### 暗号資産交換業者：トラベルルールの法令遵守調査（2024–2025）
+*法令・規制調査、ギャップ分析*
+- トラベルルールに関する法令・監督指針・自主規制規則と国内外の規制動向を調査
+- 現行の業務・システムと比較して遵守上の課題を洗い出し、対応方針の策定を支援
 
-### Crypto Exchange: Market Abuse Detection Algorithms — 2024–2025
-*Data engineering & detection logic*
-- Designed and implemented detection logic on order/execution data in BigQuery (SQL)
-- Built daily batch pipelines with Apache Airflow, from data extraction to alert output
-- Improved rules and thresholds through backtesting and analysis of false positives/negatives
-- **Tech:** BigQuery, SQL, Apache Airflow
+### 暗号資産交換業者：不公正取引検知アルゴリズムの構築・改善（2024–2025）
+*データエンジニアリング、検知ロジック設計・実装*
+- BigQuery（SQL）で注文・約定データを用いた検知ロジックを設計・実装
+- Apache Airflowで、データ抽出から検知結果の出力までを日次バッチ化
+- バックテストと誤検知・未検知の分析により、判定条件・閾値を継続的に改善
+- **使用技術：** BigQuery, SQL, Apache Airflow
 
-### Entertainment Product: Design, Development & Growth — 2024–Present
-*Product design, architecture, full-stack development & growth*
-- Owned product concept, architecture selection, UX/user flows and the design system
-- Built the frontend and backend with Next.js, using Supabase for the database and authentication
-- Designed KPIs and ran growth initiatives, contributing to growth to **~60K monthly unique users in about two years**
-- **Tech:** Next.js, React, TypeScript, Supabase, PostgreSQL
+### エンターテインメントプロダクトの設計・開発・グロース（2024–現在）
+*プロダクト設計・アーキテクチャ選定・フルスタック開発・グロース*
+- プロダクトコンセプト、技術アーキテクチャ選定、UX・ユーザーフロー、デザインシステムを担当
+- Next.jsでフロントエンド・バックエンドを構築し、Supabaseをデータベース・認証基盤として利用
+- KPI設計とグロース施策を通じて、**約2年間で月間UU6万人規模への成長**に貢献
+- **使用技術：** Next.js, React, TypeScript, Supabase, PostgreSQL
 
-### Securities Firm: Frontend Maintenance — 2023–Present
-*On-demand maintenance & operations*
-- Bug investigation, small feature changes, dependency updates and deployment support for the customer-facing website
-- **Tech:** Next.js, TypeScript, AWS (CloudFront, CloudFormation)
+### 証券会社：フロントエンドの保守・運用（2023–現在）
+*スポットでの保守・運用支援*
+- 顧客向けWebサイトの不具合調査、軽微な改修、依存パッケージ更新、デプロイ支援
+- **使用技術：** Next.js, TypeScript, AWS（CloudFront, CloudFormation）
 
-### Securities Firm Launch: Customer Website Frontend — 2021–2023
-*Frontend requirements, development & testing*
-- Defined frontend requirements (screens, flows, API interfaces, validation) for the customer-facing website
-- Developed it in Vue.js, then led the migration to Next.js mid-project
-- Built CloudFront delivery and CI/CD with CloudFormation (IaC); wrote unit and integration test specifications
-- **Tech:** Vue.js, Next.js, TypeScript, AWS (CloudFront, CloudFormation)
+### 証券会社立ち上げ：顧客向けWebサイトのフロントエンド（2021–2023）
+*フロントエンド要件定義・開発・テスト*
+- 顧客向けWebサイトのフロントエンド要件（画面、遷移、APIインターフェース、バリデーション）を定義
+- Vue.jsで開発し、プロジェクト途中でNext.jsへのリプレイスを推進
+- CloudFrontによる配信環境とCloudFormationによるCI/CD（IaC）を構築し、単体・結合テスト仕様書を作成
+- **使用技術：** Vue.js, Next.js, TypeScript, AWS（CloudFront, CloudFormation）
 
-### Securities Firm: Trade Surveillance System — 2021–2022
-*Surveillance system implementation*
-- Built a market abuse surveillance system on Nasdaq SMARTS for a newly launched securities firm
-- Implemented real-time analysis and daily monitoring of order/execution data, and turned compliance requirements into scenarios, alert conditions and thresholds
-- **Tech:** Nasdaq SMARTS
+### 証券会社：不公正取引監視システムの構築（2021–2022）
+*監視システム構築*
+- 証券会社の立ち上げに伴い、Nasdaq SMARTSを用いた不公正取引監視システムを構築
+- 注文・約定データのリアルタイム分析と日次監視を実装し、コンプライアンス要求を監視シナリオ・アラート条件・閾値へ具体化
+- **使用製品：** Nasdaq SMARTS
 
-### Listed Company: Corporate Prepaid Card Business Entry — 2021
-*Business/system planning & RFP*
-- Designed the business model, service scheme and business flows (application, screening, issuance, funding, usage, settlement)
-- Defined business/system requirements and drafted the RFP, covering functional, non-functional, operational and security requirements
+### 上場企業：法人向けプリペイドカード事業への参入（2021）
+*事業・業務・システム構想策定、RFP策定*
+- ビジネスモデル、サービススキーム、業務フロー（申込・審査・発行・入金・利用・精算）を設計
+- 業務・システム要件を定義し、機能・非機能・運用・セキュリティ要件を含むRFPを策定
 
-### Crypto Exchange & Securities Firm: Data Analytics & Data Platform — 2020
-*Data analysis & data platform*
-- Designed and visualized business KPIs, and built data marts, a data platform and BI dashboards to support data-driven decisions
+### 暗号資産交換業者・証券会社：データ分析・データ基盤構築（2020）
+*データ分析、データ基盤構築*
+- 事業KPIの設計・可視化、データマート・データ基盤・BIダッシュボードの構築を通じて、データに基づく意思決定を支援
 
-## Links
+## リンク
 
-- Company: [SasaTech inc.](https://sasatech.co.jp/)
-- X(Twitter): [@Ryuki_Sasaki](https://x.com/Ryuki_Sasaki)
-- Blog:
-  - [Zenn(Japanese)](https://zenn.dev/sasatech_sasaki)
-  - [Note(Japanese)](https://note.com/ryuki_sasaki)
+- 会社：[株式会社SasaTech](https://sasatech.co.jp/)
+- X（Twitter）：[@Ryuki_Sasaki](https://x.com/Ryuki_Sasaki)
+- ブログ：
+  - [Zenn](https://zenn.dev/sasatech_sasaki)
+  - [note](https://note.com/ryuki_sasaki)
